@@ -953,6 +953,192 @@ nav a:hover {
 
 
 /* ==========================================
+    CONTACT FORM AND FOOTER
+========================================== */
+
+#contact {
+    background-color: #121212;
+}
+
+.contact-form {
+    max-width: 540px;
+
+    margin: 0 auto;
+}
+
+.contact-form .form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    color: #f5f5f5;
+
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #333333;
+
+    border-radius: 7px;
+
+    background-color: #1c1c1c;
+
+    color: #f5f5f5;
+
+    font: inherit;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #888888;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #facc15;
+
+    outline: none;
+
+    box-shadow: 0 0 0 1px #facc15;
+}
+
+.contact-form button {
+    padding: 12px 24px;
+
+    border: 0;
+
+    border-radius: 6px;
+
+    background-color: #facc15;
+
+    color: #121212;
+
+    font: inherit;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+    background-color: #eab308;
+
+    transform: translateY(-1px);
+}
+
+footer {
+    background-color: #161616;
+
+    border-top: 1px solid #262626;
+}
+
+.footer-content {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 40px;
+
+    padding: 48px 6%;
+}
+
+.footer-brand h3 {
+    margin: 0 0 12px;
+
+    color: #f5f5f5;
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.footer-brand h3 span {
+    color: #facc15;
+}
+
+.footer-brand p {
+    max-width: 300px;
+
+    margin: 0;
+
+    color: #d4d4d4;
+}
+
+.footer-content h4 {
+    margin: 0 0 14px;
+
+    color: #f5f5f5;
+}
+
+.footer-link-list {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 8px;
+}
+
+.footer-link-list a {
+    color: #d4d4d4;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.footer-link-list a:hover {
+    color: #facc15;
+}
+
+.footer-values p {
+    margin: 0 0 4px;
+
+    color: #d4d4d4;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333333;
+}
+
+.footer-bottom p {
+    padding: 16px 6%;
+
+    color: #888888;
+
+    font-size: 14px;
+}
+
+@media (max-width: 640px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+
+        gap: 28px;
+
+        padding-top: 36px;
+
+        padding-bottom: 36px;
+    }
+}
+
+
+/* ==========================================
    17. AUTHENTICATION
 ========================================== */
 

@@ -107,17 +107,3 @@ revealElements.forEach(function(element) {
 console.log("Welcome to the Warroom website!");
 
 
-// =========================
-// 5. CURRENT YEAR
-// =========================
-
-const year = document.querySelector(".footer-bottom p");
-
-if (year) {
-
-    const currentYear = new Date().getFullYear();
-
-    year.innerHTML =
-        `&copy; ${currentYear} Warroom. All rights reserved.`;
-
-}
