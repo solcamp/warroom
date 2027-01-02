@@ -3,67 +3,224 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join Warroom</title>
+
+    <meta name="description" content="Join Warroom, a community focused on building skills, developing people and creating opportunities.">
+
+    <meta name="theme-color" content="#101010">
+
+    <title>Join Warroom | Become a Member</title>
+
     <link rel="stylesheet" href="join.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">
+    <!-- HEADER -->
+    <header class="join-header">
+        <a href="index.html" class="logo" aria-label="Warroom homepage">
             WAR<span>ROOM</span>
-        </div>
-        <a href="index.html">Back to Home</a>
+        </a>
+
+        <a href="index.html" class="back-link">
+            &larr; Back to Home
+        </a>
     </header>
 
+    <!-- MAIN CONTENT -->
     <main class="join-container">
 
-        <div class="join-heading">
-            <p>JOIN THE COMMUNITY</p>
-            <h1>Become Part of Warroom</h1>
-            <span>Bring your skills. Share your ideas. Grow with us.</span>
-        </div>
+        <section class="join-heading">
+            <p class="eyebrow">JOIN THE COMMUNITY</p>
 
-        <form id="joinForm">
+            <h1>
+                Become Part of
+                <span>Warroom.</span>
+            </h1>
 
-            <div class="form-group">
-                <label for="fullname">Full Name</label>
-                <input type="text" id="fullname"
-                    placeholder="Enter your full name" required>
+            <p class="intro">
+                Bring your skills. Share your ideas.
+                Connect with people and grow together.
+            </p>
+        </section>
+
+       
+<section class="membership-info" aria-label="Membership information">
+    <h2>Become a Warroom Member</h2>
+
+    <p>
+        Join a community built around skills development,
+        knowledge sharing, collaboration and personal growth.
+    </p>
+
+    <div class="membership-fee">
+        <span>One-Time Registration Fee</span>
+        <strong>KES 100</strong>
+    </div>
+
+    <p class="approval-note">
+        All new members are required to pay a KES 100 registration fee.
+        After payment, your application will be reviewed by the
+        Warroom administration. Membership is confirmed only after
+        admin approval.
+    </p>
+</section>
+
+
+        <!-- REGISTRATION FORM -->
+        <section class="form-section">
+
+            <div class="form-title">
+                <h2>Create Your Account</h2>
+                <p>Complete the information below to apply for membership.</p>
             </div>
 
-            <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email"
-                    placeholder="Enter your email" required>
-            </div>
+            <form id="joinForm">
 
-            <div class="form-group">
-                <label for="phone">Phone Number</label>
-                <input type="tel" id="phone"
-                    placeholder="Enter your phone number" required>
-            </div>
+                <!-- FULL NAME -->
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
 
-            <div class="form-group">
-                <label for="skills">Skills</label>
-                <select id="skills" multiple required>
-                    <option value="Technology">Technology</option>
-                    <option value="Photography">Photography</option>
-                    <option value="Communication">Communication</option>
-                    <option value="Leadership">Leadership</option>
-                    <option value="Creativity">Creativity</option>
-                    <option value="Digital Marketing">Digital Marketing</option>
-                    <option value="Business">Business</option>
-                    <option value="Other">Other</option>
-                </select>
-                <small>Hold Ctrl (Windows) or Command (Mac) to select multiple skills.</small>
-            </div>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        minlength="2"
+                        maxlength="150"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
 
-            <button type="submit">Submit Application</button>
+                <!-- EMAIL -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
 
-        </form>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        maxlength="255"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
 
-        <p id="message"></p>
+                <!-- PHONE -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="e.g. 0712345678"
+                        maxlength="20"
+                        autocomplete="tel"
+                        required
+                    >
+
+                    <small>
+                        Use a phone number you can access for membership updates.
+                    </small>
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="form-group">
+                    <label for="password">Create Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a strong password"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <small>
+                        Use at least 8 characters.
+                    </small>
+                </div>
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        placeholder="Enter your password again"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <!-- SKILLS -->
+                <div class="form-group">
+                    <label for="skills">Your Skills and Interests</label>
+
+                    <select
+                        id="skills"
+                        name="skills"
+                        multiple
+                        required
+                    >
+                        <option value="Technology">Technology</option>
+                        <option value="Photography">Photography</option>
+                        <option value="Communication">Communication</option>
+                        <option value="Leadership">Leadership</option>
+                        <option value="Creativity">Creativity</option>
+                        <option value="Digital Marketing">Digital Marketing</option>
+                        <option value="Business">Business</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <small>
+                        Select all the skills that describe you.
+                        On Mac, hold Command while selecting multiple options.
+                    </small>
+                </div>
+
+                <!-- SUBMIT -->
+                <button type="submit" id="submitButton">
+                    Submit Membership Application
+                </button>
+
+                <p class="form-disclaimer">
+                    By submitting this application, you agree to provide
+                    accurate information. Your details will be used to
+                    manage your Warroom membership.
+                </p>
+
+            </form>
+
+            <!-- FORM FEEDBACK -->
+            <div
+                id="message"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+            ></div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="join-footer">
+            <p>
+                Already part of Warroom?
+                <a href="login.html">Log in here</a>
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 Warroom. Building Skills. Building People.
+                Building Community.
+            </p>
+        </footer>
 
     </main>
 
